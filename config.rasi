@@ -10,14 +10,14 @@ terminal: "alacritty";
 * {
   /* Alacritty Default Palette */
 bg: #181818e6;            
-border-color: #d8d8d8;   
+border-color: #2e3440;   
 separator-color: #3a3a3a;
-fg: #d8d8d8;
-accent: #6a9fb5;
+fg: #d8dee9;
+accent: #eceff4;
         selected-bg: #282828;
-        selected-fg: #6a9fb5;
-        border-color: #6a9fb5;
-        separator-color: #456877;
+        selected-fg: #eceff4;
+        border-color: #2e3440;
+        separator-color: #2e3440;
         placeholder-color: #828482;
 
         background-color: transparent;
